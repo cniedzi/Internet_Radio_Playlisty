@@ -1,9 +1,8 @@
 Playlist=Italo Disco
-Radio Italo4you; http://s0.radiohost.pl:8018/stream
+Radio Italo4you; https://www.radioitalo4you.net/listen_url/listen.pls
 Italo Disco Net; https://cast2.asurahosting.com/proxy/alen/stream
 CMR Italo Disco; https://cmr-hosting.com/8050/stream
 Radio Italo Disco; https://broadcast.miami/proxy/italodisco?mp=/;
-RMI Italo Disco Classic; https://phoebe.streamerr.co:4935/stream
 RDMix Italo Disco 80s; https://cast1.torontocast.com:2130/stream
 Radio Megatron Mix; https://maxradio.azuracast.com.es:8040/MEGATRONMIX.mp3
 Radio Italo Power; https://stream.deevaradio.net:10443/italopower
@@ -13,7 +12,7 @@ Mirage Italo Dance; http://s0.radiohost.pl:9569/;
 Mirage Space; https://ssl-1.radiohost.pl:9563/stream?ver=987766
 
 Playlist=Polskie stacje
-ESKA; https://ic1.smcdn.pl/2380-1.aac 
+ESKA; https://ic1.smcdn.pl/2380-1.aac
 ESKA 2; https://ic1.smcdn.pl/1380-1.aac
 ESKA 2 Polskie Na Czasie; https://ic1.smcdn.pl/6230-1.aac
 ESKA 2 Gorąca Polska 20; https://ic1.smcdn.pl/6110-1.aac
@@ -22,33 +21,28 @@ ESKA Rock; https://ic1.smcdn.pl/5980-1.aac
 ESKA Impreska; https://ic1.smcdn.pl/6030-1.aac
 RMF FM; https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48
 RMF Maxx; https://rs202-krk.rmfstream.pl/RMFMAXXX48
-RMF Top 30 Disco Polo; https://rs9-krk2-cyfronet.rmfstream.pl/TOP5RNB
+RMF Polskie Przeboje; https://rs203-krk.rmfstream.pl/PPRZEBOJE
+RMF Disco Polo; https://rs103-krk-cyfronet.rmfstream.pl/DISCOPOLO
 Radio Zet; https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx
 PR Jedynka; http://mp3.polskieradio.pl:8900/;
 PR Dwójka; http://mp3.polskieradio.pl:8902/;
-PR Trójka; http://mp3.polskieradio.pl:8904/;
+PR Trójka; https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
 PR Czwórka; http://stream3.polskieradio.pl:8906/;
 Radio 357; https://stream.rcs.revma.com/ye5kghkgcm0uv
 VOX FM; https://ic1.smcdn.pl/3990-1.aac
 VOX FM Disco 90; https://ic1.smcdn.pl/6170-1.aac
 Radio Pogoda; https://radiostream.pl/tuba140-1.aac
-Radio Dla Ciebie; https://stream4.nadaje.com:14007/plock
 Złote Przeboje; https://radiostream.pl/tuba8920-1.mp3
+Radio Dla Ciebie; http://stream2.nadaje.com:11140/rdc
 Antyradio; https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
 Radio Victoria; http://stream.v4.radiovictoria.pl:8176/;
-Radio FAMA Żyrardów; http://stream4.nadaje.com:13770
 Radio Mbox; https://s1.slotex.pl:7462/;
 Radio Mbox Polska Muzyka; https://s3.slotex.pl:7072/stream
 Radio Mbox Gold Hits; https://s3.slotex.pl:7276/stream
 Radio Mbox Disco Polo; https://s3.slotex.pl:7222/stream
 
-
-
-
 Playlist=Lata '80
 CMR 70s, 80s, 90s; http://cmr-hosting.com:8030/;stream/1
-Platinium Maxi 80; https://www.radioking.com/play/platinium-80/698833
-Classics Radio 80's Hits; https://vriezenet.nl:11050/80mp3
 Futura.FM 80s Today; https://futura.fm/stream.ogg?ts=1699656027.325
 80s80s Digital; https://streams.80s80s.de/web/aac-64
 80s80s In The Mix; https://regiocast.streamabc.net/regc-80s80smix8012507-aacplus-64-3407713
@@ -64,6 +58,8 @@ Futura.FM 80s Today; https://futura.fm/stream.ogg?ts=1699656027.325
 ON Radio 80s; https://0n-80s.radionetz.de/0n-80s.aac
 FluxFM 80s; http://streams.fluxfm.de/80er/mp3-320/
 Radio Back To The 80; http://149.56.185.82:8135/
+RMF 80s; https://rs101-krk.rmfstream.pl/80S
+Radio ZET 80; https://zt03.cdn.eurozet.pl/ZET080.mp3
 
 Playlist=Lata '90
 CMR 70s, 80s, 90s; http://cmr-hosting.com:8030/;stream/1
@@ -74,7 +70,9 @@ CMR 70s, 80s, 90s; http://cmr-hosting.com:8030/;stream/1
 90s90s Lovesongs; http://streams.90s90s.de/love/aac-64/
 ON Radio 90s; https://0n-90s.radionetz.de/0n-90s.aac
 Raute Musik 90s; http://90s-high.rautemusik.fm/
-
+Radio 90 FM; https://srv0.streamradiowy.eu/radio90
+Radio ZET 90; https://zt03.cdn.eurozet.pl/ZET090.mp3
+RMF 90s Dance; https://rs9-krk2.rmfstream.pl/90SDANCE
 
 Playlist=Greatest Hits
 ON Radio Greatest Hits; https://0n-greatesthits.radionetz.de/0n-greatesthits.aac
@@ -87,9 +85,16 @@ Playlist=Christmas
 Christmas Vinyl HD; https://icecast.walmradio.com:8443/christmas
 80s80s Christmas; https://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017
 ON Radio Christmas; https://0n-christmas.radionetz.de/0n-christmas.aac
-Christmas Songs Radio; https://christmassongsradio.com/cheetah.streemlion.pls
+Christmas Songs Radio; https://cheetah.streemlion.com:1050/stream
+RMF Kolędy; http://31.192.216.7/KOLEDY
+Radio ZET Kolędy; https://zt02.cdn.eurozet.pl/ZETKOL.mp3
 
 Playlist=Lovesongs
 ON Radio Love; https://0n-love.radionetz.de/0n-love.aac
 80s80s Lovesongs; https://streams.80s80s.de/love/mp3-192/streams
 90s90s Lovesongs; http://streams.90s90s.de/love/aac-64/
+
+Playlist=FLAC
+AIDa radio; https://cdn05.radio.cloud:8128/AIDA-OMNIA-GAI
+Youventus Radio; http://s2.audiostream.hu:8090/juventus_FLAC
+Radio Paradise; https://stream.radioparadise.com/flacbg
